@@ -10,8 +10,8 @@ description = "A 3D stage for egui: models turned with the mouse, drawn with wgp
 
 [dependencies]
 bytemuck = { version = "1.25.2", features = ["derive"] }
-egui = "0.37.0"
-egui-wgpu = { version = "0.37.0", default-features = false }
+egui = "0.38.0"
+egui-wgpu = { version = "0.38.0", default-features = false }
 glam = { version = "0.34.1", features = ["bytemuck"] }
 tanki-model = { path = "../tanki-model" }
 
@@ -19,5 +19,5 @@ tanki-model = { path = "../tanki-model" }
 image.workspace = true
 pollster = "1.0.1"
 # The app gets its backends through eframe; headless tests pick theirs here.
-wgpu = "30.0.1"
+wgpu = "31.0.1"
 tanki-testkit = { path = "../tanki-testkit" }
